@@ -11,16 +11,19 @@ Je l'ai conçu et développé seule en 2024, pour le titre **Développeur Web et
 
 ## Le site en images
 
-<img width="100%" alt="La fiche d'un restaurant à côté de la liste des résultats et de la carte" src="docs/images/fiche.jpg" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/fiche.jpg" />
+  <img width="100%" alt="Démonstration : choisir les restaurants, déplacer la carte, ouvrir la fiche de l'un d'eux" src="docs/images/demo.webp" />
+</picture>
 
 <table>
   <tr>
-    <td width="72%"><img alt="La page d'accueil : la carte et les quatre catégories de lieux" src="docs/images/accueil.jpg" /></td>
+    <td width="72%"><img alt="La fiche d'un restaurant à côté de la liste des résultats et de la carte" src="docs/images/fiche.jpg" /></td>
     <td width="28%"><img alt="La recherche sur un téléphone" src="docs/images/telephone.jpg" /></td>
   </tr>
 </table>
 
-<sub>Captures faites avec des lieux d'exemple. Fond de carte © les contributeurs d'OpenStreetMap.</sub>
+<sub>Démonstration et captures faites avec des lieux d'exemple. Fond de carte © les contributeurs d'OpenStreetMap.</sub>
 
 ## Ce qu'on peut faire
 
