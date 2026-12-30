@@ -66,7 +66,7 @@ Il faut le [SDK .NET 8](https://dotnet.microsoft.com/download/dotnet/8.0) ou une
 dotnet test src/DogFriendly.Tests
 ```
 
-Pour lancer le site complet, il faut une base PostgreSQL, un projet Firebase et un espace Cloudflare R2. Tout est expliqué dans le [guide technique](docs/guide-technique.md).
+Pour lancer le site complet, il faut une base PostgreSQL pour les données, un projet Firebase pour la connexion et un espace Cloudflare R2 pour les photos. Tout est expliqué dans le [guide technique](docs/guide-technique.md).
 
 <p><img width="100%" alt="" src="docs/images/fil.svg" /></p>
 
